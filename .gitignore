@@ -1,0 +1,8 @@
+node_modules/
+compilers/
+fixtures/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "name": "ts7-compiler-benchmark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate-fixtures.mjs",
+    "bench": "node run-benchmarks.mjs"
+  }
+}
